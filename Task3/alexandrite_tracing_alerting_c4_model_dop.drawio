@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 YaBrowser/24.10.0.0 Safari/537.36">
   <diagram name="Page-1" id="q5gKrhV2WKv8pvfnoQvh">
-    <mxGraphModel dx="2235" dy="2494" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2659" dy="2745" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -87,7 +87,7 @@
         </mxCell>
         <object placeholders="1" c4Name="Jewerly Store System" c4Type="SystemScopeBoundary" c4Application="Software System" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="6bDfexBDMjg7O7AECw8N-19">
           <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="1590" width="2790" x="500" y="-130" as="geometry" />
+            <mxGeometry height="1630" width="2440" x="500" y="-170" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="6bDfexBDMjg7O7AECw8N-21" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;" target="6bDfexBDMjg7O7AECw8N-1">
@@ -163,6 +163,41 @@
         <mxCell id="m17shkpWxA_Qq8IXQ64x-13" connectable="0" parent="6bDfexBDMjg7O7AECw8N-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="Sends metrics(HTTP/metrics)" vertex="1">
           <mxGeometry relative="1" x="-0.4053" y="-2" as="geometry">
             <mxPoint x="1502" y="101" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17shkpWxA_Qq8IXQ64x-14" connectable="0" parent="6bDfexBDMjg7O7AECw8N-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="Reads metrics PromQL" vertex="1">
+          <mxGeometry relative="1" x="-0.4053" y="-2" as="geometry">
+            <mxPoint x="1832" y="-269" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17shkpWxA_Qq8IXQ64x-15" connectable="0" parent="6bDfexBDMjg7O7AECw8N-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="Sends alerts (HTTP API)" vertex="1">
+          <mxGeometry relative="1" x="-0.4053" y="-2" as="geometry">
+            <mxPoint x="1822" y="251" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17shkpWxA_Qq8IXQ64x-17" connectable="0" parent="6bDfexBDMjg7O7AECw8N-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="Writes traces (OTLP/gRPC)" vertex="1">
+          <mxGeometry relative="1" x="-0.4053" y="-2" as="geometry">
+            <mxPoint x="1362" y="-269" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17shkpWxA_Qq8IXQ64x-18" connectable="0" parent="6bDfexBDMjg7O7AECw8N-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="Reads traces (HTTP API)" vertex="1">
+          <mxGeometry relative="1" x="-0.4053" y="-2" as="geometry">
+            <mxPoint x="1352" y="-461" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17shkpWxA_Qq8IXQ64x-20" connectable="0" parent="6bDfexBDMjg7O7AECw8N-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="Telemetry metrics HTTP" vertex="1">
+          <mxGeometry relative="1" x="-0.4053" y="-2" as="geometry">
+            <mxPoint x="1592" y="-199" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17shkpWxA_Qq8IXQ64x-25" connectable="0" parent="6bDfexBDMjg7O7AECw8N-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="Sends critical alerts" vertex="1">
+          <mxGeometry relative="1" x="-0.4053" y="-2" as="geometry">
+            <mxPoint x="1922" y="531" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17shkpWxA_Qq8IXQ64x-26" connectable="0" parent="6bDfexBDMjg7O7AECw8N-27" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" value="Sends critical/non-critical alerts" vertex="1">
+          <mxGeometry relative="1" x="-0.4053" y="-2" as="geometry">
+            <mxPoint x="1932" y="731" as="offset" />
           </mxGeometry>
         </mxCell>
         <object placeholders="1" c4Name="Seller" c4Type="Person" c4Description="Operates with order, confirms manufacturing for the user" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="6bDfexBDMjg7O7AECw8N-30">
@@ -297,9 +332,6 @@
             <mxGeometry height="120" width="240" x="2050" y="260" as="geometry" />
           </mxCell>
         </object>
-        <mxCell id="SibOBuoW6jwDwwqwXDYV-3" edge="1" parent="1" source="ne58_VQi_Ur-eeJXXFZe-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.46;entryY=0.021;entryDx=0;entryDy=0;entryPerimeter=0;" target="SibOBuoW6jwDwwqwXDYV-2">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <object placeholders="1" c4Name="Grafana" c4Type="Container" c4Technology="Grafana" c4Description="Dashboards: order stages, latency etc." label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="m17shkpWxA_Qq8IXQ64x-2">
           <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#d5e8d4;align=center;arcSize=10;strokeColor=#82b366;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
             <mxGeometry height="120" width="240" x="2620" y="-90" as="geometry" />
@@ -320,7 +352,7 @@
         </mxCell>
         <object placeholders="1" c4Name="Alertmanager" c4Type="Container" c4Technology="Alertmanager" c4Description="Routing, escalation, sending" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%: %c4Technology%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="m17shkpWxA_Qq8IXQ64x-5">
           <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=11;labelBackgroundColor=none;fillColor=#d5e8d4;align=center;arcSize=10;strokeColor=#82b366;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
-            <mxGeometry height="120" width="240" x="2620" y="750" as="geometry" />
+            <mxGeometry height="120" width="240" x="2620" y="830" as="geometry" />
           </mxCell>
         </object>
         <mxCell id="m17shkpWxA_Qq8IXQ64x-8" edge="1" parent="1" source="ne58_VQi_Ur-eeJXXFZe-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="m17shkpWxA_Qq8IXQ64x-2">
@@ -367,6 +399,41 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="m17shkpWxA_Qq8IXQ64x-16" edge="1" parent="1" source="SibOBuoW6jwDwwqwXDYV-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="ne58_VQi_Ur-eeJXXFZe-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m17shkpWxA_Qq8IXQ64x-19" edge="1" parent="1" source="SibOBuoW6jwDwwqwXDYV-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=1 4;strokeWidth=2;" target="m17shkpWxA_Qq8IXQ64x-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <object placeholders="1" c4Name="Incident Management System" c4Type="Software System" c4Description="Register and manage incidents" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="m17shkpWxA_Qq8IXQ64x-21">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="3020" y="1000" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Slack/Telegram" c4Type="Software System" c4Description="Text/media messenger" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#cccccc&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="m17shkpWxA_Qq8IXQ64x-22">
+          <mxCell parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#8C8496;fontColor=#ffffff;align=center;arcSize=10;strokeColor=#736782;metaEdit=1;resizable=0;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="120" width="240" x="3020" y="1192" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="m17shkpWxA_Qq8IXQ64x-23" edge="1" parent="1" source="m17shkpWxA_Qq8IXQ64x-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="m17shkpWxA_Qq8IXQ64x-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2740" y="1060" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m17shkpWxA_Qq8IXQ64x-24" edge="1" parent="1" source="m17shkpWxA_Qq8IXQ64x-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="m17shkpWxA_Qq8IXQ64x-22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2740" y="1252" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <object placeholders="1" c4Name="Alerting" c4Type="SystemScopeBoundary" c4Application="Metric and Alerting System" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="m17shkpWxA_Qq8IXQ64x-27">
+          <mxCell parent="1" style="rounded=1;fontSize=11;whiteSpace=wrap;html=1;dashed=1;arcSize=20;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;labelBorderColor=none;spacingTop=0;spacing=10;dashPattern=8 4;metaEdit=1;rotatable=0;perimeter=rectanglePerimeter;noLabel=0;labelPadding=0;allowArrows=0;connectable=0;expand=0;recursiveResize=0;editable=1;pointerEvents=0;absoluteArcSize=1;points=[[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0.25,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0],[0,0.25,0]];" vertex="1">
+            <mxGeometry height="1132" width="330" x="2570" y="-120" as="geometry" />
+          </mxCell>
+        </object>
       </root>
     </mxGraphModel>
   </diagram>
